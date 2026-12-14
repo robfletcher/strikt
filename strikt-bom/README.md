@@ -8,9 +8,9 @@ For example:
 
 ```kotlin
 dependencies {
-  testImplementation(platform("io.strikt:strikt-bom:{{ site.version }}"))
-  testImplementation("io.strikt:strikt-arrow")
-  testImplementation("io.strikt:strikt-jackson")
-  testImplementation("io.strikt:strikt-jvm")
+  testImplementation(platform("gg.ole.strikt:strikt-bom:{{ site.version }}"))
+  testImplementation("gg.ole.strikt:strikt-arrow")
+  testImplementation("gg.ole.strikt:strikt-jackson")
+  testImplementation("gg.ole.strikt:strikt-jvm")
 }
 ```

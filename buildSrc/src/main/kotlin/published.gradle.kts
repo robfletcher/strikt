@@ -22,8 +22,8 @@ publishing {
   publications {
     getByName<MavenPublication>("nebula") {
       pom {
-        description.set("An assertion library for Kotlin")
-        url.set("https://strikt.io/")
+        description.set("An assertion library for Kotlin (gg.ole.strikt fork of io.strikt)")
+        url.set("https://github.com/ogolberg/strikt")
         licenses {
           license {
             name.set("The Apache License, Version 2.0")
@@ -31,21 +31,30 @@ publishing {
           }
         }
         developers {
+          // Maintainer of this fork.
+          developer {
+            id.set("ogolberg")
+            name.set("Oleg Golberg")
+            url.set("https://github.com/ogolberg")
+            roles.set(listOf("Fork maintainer"))
+          }
+          // Original author of Strikt (https://github.com/robfletcher/strikt).
           developer {
             id.set("robfletcher")
             name.set("Rob Fletcher")
-            email.set("rob at freeside.co")
+            url.set("https://github.com/robfletcher")
+            roles.set(listOf("Original author"))
           }
         }
         inceptionYear.set("2017")
         scm {
-          connection.set("scm:git:git://github.com/robfletcher/strikt.git")
-          developerConnection.set("scm:git:ssh://github.com/robfletcher/strikt.git")
-          url.set("http://github.com/robfletcher/strikt/")
+          connection.set("scm:git:git://github.com/ogolberg/strikt.git")
+          developerConnection.set("scm:git:ssh://github.com/ogolberg/strikt.git")
+          url.set("https://github.com/ogolberg/strikt/")
         }
         issueManagement {
           system.set("GitHub Issues")
-          url.set("https://github.com/robfletcher/strikt/issues")
+          url.set("https://github.com/ogolberg/strikt/issues")
         }
       }
     }

@@ -8,5 +8,5 @@ Extensions for assertions and traversals on [Gradle](https://github.com/gradle/g
 Add the following to your dependencies:
 
 ```kotlin
-testImplementation("io.strikt:strikt-gradle:{{ site.version }}")
+testImplementation("gg.ole.strikt:strikt-gradle:{{ site.version }}")
 ```

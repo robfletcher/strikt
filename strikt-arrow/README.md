@@ -8,5 +8,5 @@ Extensions for assertions and traversals on types from the [Arrow](https://arrow
 Add the following to your dependencies:
 
 ```kotlin
-testImplementation("io.strikt:strikt-arrow:{{ site.version }}")
+testImplementation("gg.ole.strikt:strikt-arrow:{{ site.version }}")
 ```

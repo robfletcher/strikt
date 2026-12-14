@@ -8,5 +8,5 @@ Extensions for assertions and traversals on types from the [Mockk](https://mockk
 Add the following to your dependencies:
 
 ```kotlin
-testImplementation("io.strikt:strikt-mockk:{{ site.version }}")
+testImplementation("gg.ole.strikt:strikt-mockk:{{ site.version }}")
 ```

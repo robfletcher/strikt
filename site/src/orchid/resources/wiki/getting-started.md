@@ -8,7 +8,7 @@ It can be used with JUnit, Spek or any other runner that supports tests written 
 
 ## Installation
 
-Strikt is available from Maven Central.
+This fork of Strikt is available from Maven Central under the `gg.ole.strikt` group (the [original project](https://github.com/robfletcher/strikt) by Rob Fletcher is published as `io.strikt`).
 Add the following to your `build.gradle` or `build.gradle.kts`.
 
 ```kotlin
@@ -17,7 +17,7 @@ repositories {
 }
 
 dependencies {
-  testImplementation("io.strikt:strikt-core:{{ site.version }}")
+  testImplementation("gg.ole.strikt:strikt-core:{{ site.version }}")
 }
 ```
 

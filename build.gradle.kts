@@ -34,7 +34,7 @@ repositories {
 }
 
 allprojects {
-  group = "io.strikt"
+  group = "gg.ole.strikt"
 }
 
 subprojects {

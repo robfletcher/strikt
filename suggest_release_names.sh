@@ -14,7 +14,7 @@ then
   exit 1
 fi
 
-PREVIOUS=$(curl 'https://api.github.com/repos/robfletcher/strikt/releases?per_page=1000' -H "Authorization: token $GITHUB_TOKEN" -s | jq '.[] | .name' | tr -d "\"" | sort)
+PREVIOUS=$(curl 'https://api.github.com/repos/ogolberg/strikt/releases?per_page=1000' -H "Authorization: token $GITHUB_TOKEN" -s | jq '.[] | .name' | tr -d "\"" | sort)
 NAMES=$(curl 'http://www.voidstate.com/name_generator/index.php?action=display_results' -s --data 'action=display_results&dd1%5B%5D=All_Adjective&dd1%5B%5D=All_Noun&numberToDisplay=10' | pup 'table td strong text{}' | sort)
 while read -r name
 do

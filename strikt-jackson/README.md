@@ -8,5 +8,5 @@ Extensions for assertions and traversals on types [Jackson](https://github.com/F
 Add the following to your dependencies:
 
 ```kotlin
-testImplementation("io.strikt:strikt-jackson:{{ site.version }}")
+testImplementation("gg.ole.strikt:strikt-jackson:{{ site.version }}")
 ```
