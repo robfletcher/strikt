@@ -1,9 +1,25 @@
 
-# Strikt
+# Strikt (`gg.ole.strikt` fork)
 
-> **This is a fork.** Strikt was created by [Rob Fletcher](https://github.com/robfletcher), and the original project lives at [robfletcher/strikt](https://github.com/robfletcher/strikt) ([strikt.io](https://strikt.io/)).
-> This fork is maintained separately by [Oleg Golberg](https://github.com/ogolberg) and is published to Maven Central under the `gg.ole.strikt` group instead of `io.strikt`.
-> It is not affiliated with or endorsed by the original author; all credit for the design of Strikt goes to Rob and the [original contributors](https://github.com/robfletcher/strikt/graphs/contributors).
+> [!IMPORTANT]
+> **This repository is a fork of [robfletcher/strikt](https://github.com/robfletcher/strikt), not the original project.**
+> Strikt was created by [Rob Fletcher](https://github.com/robfletcher); this fork is maintained independently by [Oleg Golberg](https://github.com/ogolberg) and is not affiliated with or endorsed by the original author.
+
+## About this fork
+
+| | Original | This fork |
+|---|---|---|
+| Repository | [robfletcher/strikt](https://github.com/robfletcher/strikt) | [ogolberg/strikt](https://github.com/ogolberg/strikt) |
+| Author / maintainer | [Rob Fletcher](https://github.com/robfletcher) | [Oleg Golberg](https://github.com/ogolberg) |
+| Maven group | `io.strikt` | `gg.ole.strikt` |
+| Kotlin packages | `strikt.*` | `strikt.*` (unchanged) |
+| Documentation | [strikt.io](https://strikt.io/) | uses the upstream docs |
+| Issues | [robfletcher/strikt/issues](https://github.com/robfletcher/strikt/issues) | [ogolberg/strikt/issues](https://github.com/ogolberg/strikt/issues) |
+
+All credit for the design of Strikt goes to Rob and the [original contributors](https://github.com/robfletcher/strikt/graphs/contributors).
+If you are looking for the original library, use the `io.strikt` artifacts from the upstream repository.
+
+## What is Strikt?
 
 Strikt is an assertion library for Kotlin intended for use with a test runner such as [JUnit](https://junit.org/junit5/), [Minutest](https://github.com/dmcg/minutest), [Spek](http://spekframework.org/), or [KotlinTest](https://github.com/kotlintest/kotlintest).
 
